@@ -108,7 +108,7 @@ select 'total_product' , count(product_name) from gold.dim_products
 union all 
 select 'total_customers' , count(customer_key) from gold.dim_customers
 union all
-select 'total_customer without order' , count(distinct customer_key) from gold.fact_sales
+select 'total_customer with order' , count(distinct customer_key) from gold.fact_sales
 
 
 --------------------------------------------------
